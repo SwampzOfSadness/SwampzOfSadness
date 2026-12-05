@@ -13,9 +13,10 @@
     <td align="center" style="color: #FAD6D3;">
       <b>Chιshιყα ᵒʳ Aυtσρsყ</b>
       <br><br>
-      INFJ ,, 4teen ; Hungarian , sx469
-      <br><br>
-      I Luhv Cuddles And Snuggles !
+      INFJ ; 4teen ; Hungarian ; sx469
+      <br>
+      <br>
+      I Luhv Cuddles And Snuggles , Do Not Hesitate To Interact With Me !
       <br>
       All Art Creditz Go To
       <a href="https://github.com/elijahNiccky" style="color: #FAD6D3;">Elite</a>! ♡
