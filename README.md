@@ -1,4 +1,4 @@
-## Hi there 👋
+<div align="center"><img src="https://komarev.com/ghpvc/?username=SwampzOfSadness&label=Strawberries&color=A14F4B&style=flat" alt="Strawberries" /><br><br>
 
 <!--
 **SwampzOfSadness/SwampzOfSadness** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
