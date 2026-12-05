@@ -10,15 +10,15 @@
 
 <table align="center">
   <tr>
-    <td align="center">
+    <td align="center" style="color: #FAD6D3;">
       <b>Chιshιყα ᵒʳ Aυtσρsყ</b>
       <br><br>
       INFJ ,, 4teen ; Hungarian , sx469
-  <br>
-
-  I Luhv Cuddles And Snuggles !
+      <br><br>
+      I Luhv Cuddles And Snuggles !
       <br>
-      All Art Creditz Go To Elite! ♡
+      All Art Creditz Go To
+      <a href="https://github.com/elijahNiccky" style="color: #FAD6D3;">Elite</a>! ♡
     </td>
   </tr>
 </table>
