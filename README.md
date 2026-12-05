@@ -2,6 +2,29 @@
 
 
 <div align="center"><img src="https://komarev.com/ghpvc/?username=SwampzOfSadness&label=Strawberries&color=A14F4B&style=flat" alt="Strawberries" /><br><br>
+<p align="center">
+  <img src="YOUR_TOP_BANNER_URL" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/♡_ABOUT_ME_♡-FAD6D3?style=flat-square">
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>♡ Hello there! ♡</b>
+      <br><br>
+      Hi! I'm [your name / nickname]!
+      <br>
+      Welcome to my little corner of GitHub.
+      <br><br>
+      I love [your interests, hobbies and fandoms].
+      <br>
+      Feel free to look around! ♡
+    </td>
+  </tr>
+</table>
 
 <img src="https://github.com/user-attachments/assets/6f008329-f042-4baa-a7c7-c52565507158" />
 
