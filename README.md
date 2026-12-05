@@ -1,7 +1,8 @@
+<div align="center"><img src="https://komarev.com/ghpvc/?username=SwampzOfSadness&label=Strawberries&color=A14F4B&style=flat" alt="Strawberries" /><br><br>
+  
 <img src="https://github.com/user-attachments/assets/52850ee4-6928-4b03-b6f6-4911c86fc30d" />
 
 
-<div align="center"><img src="https://komarev.com/ghpvc/?username=SwampzOfSadness&label=Strawberries&color=A14F4B&style=flat" alt="Strawberries" /><br><br>
 
 <p align="center">
   <img src="https://img.shields.io/badge/♡_ABOUT_ME_♡-FAD6D3?style=flat-square">
