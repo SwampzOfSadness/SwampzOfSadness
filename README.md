@@ -28,6 +28,11 @@
 
 
 <img src="https://github.com/user-attachments/assets/8a8fe206-eb8d-4aa6-b423-212630d45c46" />
+<img src="https://github.com/user-attachments/assets/9473c6fb-c336-4bdf-ad36-fd6b9efa313f" alt="Decoration" />
+<a href="https://autopsiedgore.atabook.org/">𝙖𝙩𝙖𝙗𝙤𝙤𝙠</a> ✦︎
+<a href="https://pronouns.cc/@AutopsiedGore">Prns.cc</a> ✦︎
+<a href="https://Anatopsy.straw.page">StrawPage</a>
+<img src="https://github.com/user-attachments/assets/9473c6fb-c336-4bdf-ad36-fd6b9efa313f" alt="Decoration" /><br><br>
 
 <img src="https://github.com/user-attachments/assets/c9208186-3cc8-4a2c-ac0b-7560a874b5a2" />
 <a href="https://github.com/kittinan/spotify-github-profile">
