@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/♡_ABOUT_ME_♡-F23AA1?style=flat-square">
+  <img src="https://img.shields.io/badge/♡_ABOUT_ME_♡-FAD6D3?style=flat-square">
 </p>
 
 <table align="center">
