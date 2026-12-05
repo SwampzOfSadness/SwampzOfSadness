@@ -30,6 +30,9 @@
 <img src="https://github.com/user-attachments/assets/8a8fe206-eb8d-4aa6-b423-212630d45c46" />
 
 <img src="https://github.com/user-attachments/assets/c9208186-3cc8-4a2c-ac0b-7560a874b5a2" />
+<a href="https://github.com/kittinan/spotify-github-profile">
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31lroerkaedbcos3oc4su6kuf5uq&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff0000&bar_color_cover=false" alt="Spotify GitHub Profile" />
+</a><br><br>
 
 <img src="https://github.com/user-attachments/assets/3515ca97-782e-4e39-9f3a-9087a76a3e39" />
 <!--
