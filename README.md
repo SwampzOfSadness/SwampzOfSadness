@@ -1,4 +1,5 @@
-<img width="1500" height="263" alt="1000039773" src="https://github.com/user-attachments/assets/44cbbd6e-921b-4e46-b08c-29ea3c92b713" />
+<img width="1500" height="263" alt="1000039776" src="https://github.com/user-attachments/assets/52850ee4-6928-4b03-b6f6-4911c86fc30d" />
+
 
 <div align="center"><img src="https://komarev.com/ghpvc/?username=SwampzOfSadness&label=Strawberries&color=A14F4B&style=flat" alt="Strawberries" /><br><br>
 
