@@ -13,7 +13,7 @@
     <td align="center" style="color: #FAD6D3;">
       <b>Chιshιყα ᵒʳ Aυtσρsყ</b>
       <br><br>
-      INFJ ; 4teen ; Hungarian ; sx469
+      INFJ ; 4teen ; Hungarian ; sx146
       <br>
       <br>
       I Luhv Cuddles And Snuggles , Do Not Hesitate To Interact With Me !
